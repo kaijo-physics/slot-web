@@ -94,7 +94,7 @@ const sketch = (p: p5) => {
         resetCounter++;
         if (resetCounter >= 5) {
           if(!alert(`${Number(inp.value()) * pointScale}点`)) {
-            window.location.href = "/index.html";
+            window.location.href = "./index.html";
           }
         }
       } else {

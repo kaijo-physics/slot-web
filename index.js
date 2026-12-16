@@ -6,7 +6,7 @@ function sleep(waitMsec) {
 }
 
 function navigate() {
-  window.location.href = "/play.html";
+  window.location.href = "./play.html";
 }
 
 function toggle() {
